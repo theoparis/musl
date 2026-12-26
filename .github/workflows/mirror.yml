@@ -16,6 +16,6 @@ jobs:
         run: |
           git clone --bare git://git.musl-libc.org/musl musl.git
           cd musl.git
-          git push --force --prune "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com{{ github.repository }}.git" \
+          git push --force --prune "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" \
             +refs/heads/master:refs/heads/master \
             +refs/tags/*:refs/tags/*
